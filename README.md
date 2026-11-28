@@ -1,5 +1,9 @@
 # 公文 Word 文档生成器
 
+> **本项目已由 [md2docx-cn](https://github.com/matthewliuaw-wq/md2docx-cn) 取代，不再更新。**
+> 新项目把公文、方案、书稿三种 Word 排版合并为一个 skill，公文模式沿用本项目的做法，并有修正。
+> 请克隆新仓库：`git clone https://github.com/matthewliuaw-wq/md2docx-cn.git`。本仓库保留供查阅。
+
 将符合公文 Markdown 写作规范的 `.md` 文件，自动转换为符合 GB/T 9704 标准的 Word 公文文档。
 
 ## 快速开始
